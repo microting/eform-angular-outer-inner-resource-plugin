@@ -29,8 +29,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microting.eFormApi.BasePn" Version="11.0.1" />
-    <PackageReference Include="Microting.eFormOuterInnerResourceBase" Version="11.0.0" />
+    <PackageReference Include="Microting.eFormApi.BasePn" Version="11.0.2" />
+    <PackageReference Include="Microting.eFormOuterInnerResourceBase" Version="11.0.1" />
     <PackageReference Include="OtpSharp.Core" Version="1.0.0" />
     <PackageReference Include="Microting.eForm" Version="11.0.2" />
     <PackageReference Include="Sentry" Version="7.1.0" />
