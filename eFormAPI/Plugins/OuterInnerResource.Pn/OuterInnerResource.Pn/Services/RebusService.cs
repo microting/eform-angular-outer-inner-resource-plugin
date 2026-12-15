@@ -67,7 +67,6 @@ namespace OuterInnerResource.Pn.Services
             var rabbitMqUser = core.GetSdkSetting(Settings.rabbitMqUser).GetAwaiter().GetResult();
             Console.WriteLine($"rabbitMqUser: {rabbitMqUser}");
             var rabbitMqPassword = core.GetSdkSetting(Settings.rabbitMqPassword).GetAwaiter().GetResult();
-            Console.WriteLine($"rabbitMqPassword: {rabbitMqPassword}");
             _dbContextHelper = new DbContextHelper(connectionString);
             _container.Register(Component.For<Core>().Instance(core));
             _container.Register(Component.For<DbContextHelper>().Instance(_dbContextHelper));
