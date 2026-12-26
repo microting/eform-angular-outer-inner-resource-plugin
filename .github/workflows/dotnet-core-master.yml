@@ -51,6 +51,7 @@ jobs:
       with:
         name: outer-inner-resource-container
         path: outer-inner-resource-container.tar
+        retention-days: 2
   outer-inner-resource-playwright-test:
     needs: outer-inner-resource-build
     runs-on: ubuntu-22.04
