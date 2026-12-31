@@ -37,13 +37,13 @@ jobs:
       run: cd eform-angular-frontend/eform-client && node scripts/check-button-conventions.js src/app/plugins/modules/outer-inner-resource-pn
     - name: Get the version release
       id: get_release_version
-      run: echo ::set-output name=VERSION::$(cd eform-angular-outer-inner-resource-plugin && git describe --abbrev=0 --tags | cut -d "v" -f 2)
+      run: echo ::set-output name=VERSION::$(cd eform-angular-outer-inner-resource-plugin && git describe --abbrev=0 --tags --match 'v*' | cut -d "v" -f 2)
     - name: Get the version
       id: get_version
-      run: echo ::set-output name=VERSION::$(cd eform-angular-outer-inner-resource-plugin && git describe --abbrev=0 --tags | cut -d "v" -f 2)
+      run: echo ::set-output name=VERSION::$(cd eform-angular-outer-inner-resource-plugin && git describe --abbrev=0 --tags --match 'v*' | cut -d "v" -f 2)
     - name: Get the work order version
       id: get_frontend_version
-      run: echo ::set-output name=FRONTENDVERSION::$(cd eform-angular-frontend && git describe --abbrev=0 --tags | cut -d "v" -f 2)
+      run: echo ::set-output name=FRONTENDVERSION::$(cd eform-angular-frontend && git describe --abbrev=0 --tags --match 'v*' | cut -d "v" -f 2)
     - name: Copy Dockerfile
       run: cp eform-angular-outer-inner-resource-plugin/Dockerfile .
     - name: Build the tagged Docker image
